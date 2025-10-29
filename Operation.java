@@ -4,4 +4,10 @@ public class Operation {
 	System.out.println("Bonjour");
 	return a*b;
    }
+   public static int soustraire(int x, int y) {
+        return x - y;
+    }
+  public static int additionner(int x, int y) {
+        return x + y;
+    }
 }
