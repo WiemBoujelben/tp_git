@@ -12,6 +12,6 @@ public class Main {
         System.out.println(a + " * " + b + " = " + resultatMultiplication);
         System.out.println(a + " - " + b + " = " + resultatSoustraction);
         System.out.println(a + " + " + b + " = " + resultatAddition);
-	System.out.println("bienvenue");
+	System.out.println("aurevoir");
    }
 }
