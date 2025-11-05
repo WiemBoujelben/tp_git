@@ -5,9 +5,13 @@ public class Operation {
 	return a*b;
    }
 <<<<<<< HEAD
-   public static double division(int a,int b){
-	return a/b;
-  }
+   public static double division(int a, int b){
+        if (b != 0) {
+            return (double) a / b;
+        } else {
+            return 0;
+        }
+   }
 =======
    public static int soustraire(int x, int y) {
         return x - y;
